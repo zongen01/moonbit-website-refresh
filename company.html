@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>关于我们 · 月比特科技</title>
+    <meta
+      name="description"
+      content="了解月比特科技、创始团队与 MoonBit 技术发展历程。"
+    />
+    <meta property="og:title" content="关于我们 · 月比特科技" />
+    <meta
+      property="og:description"
+      content="了解 MoonBit 编程语言、MoonBit 365 智能体与开源生态。"
+    />
+    <meta property="og:type" content="website" />
+    <meta name="theme-color" content="#FAFAFC" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#08090E" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" type="image/png" href="./moonbit-logo.png" />
+    <script>
+      (function () {
+        try {
+          var pref = localStorage.getItem('yuebite-theme');
+          var systemDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var isDark = pref === 'dark' || (pref !== 'light' && systemDark);
+          if (isDark) {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <script type="module" crossorigin src="/moonbit-website-refresh/assets/main-BpjO65ts.js"></script>
+    <link rel="stylesheet" crossorigin href="/moonbit-website-refresh/assets/main-gdlsjrTf.css">
+  </head>
+  <body class="bg-[#FAFAFC] text-[#11131B] dark:bg-[#08090E] dark:text-[#EEF0F7] antialiased selection:bg-indigo-500/20 selection:text-indigo-700 dark:selection:text-indigo-200">
+    <div id="root"></div>
+  </body>
+</html>
